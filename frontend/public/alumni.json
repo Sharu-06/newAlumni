@@ -1,0 +1,44 @@
+[
+  {
+    "id": 1,
+    "name": "Arun Kumar",
+    "batch": "2020",
+    "company": "TCS",
+    "role": "Senior Software Engineer",
+    "location": "Chennai",
+    "skills": ["Java", "Spring Boot", "Microservices"],
+    "career": [
+      { "year": "2020", "role": "Developer", "company": "TCS" },
+      { "year": "2023", "role": "Senior Software Engineer", "company": "TCS" }
+    ],
+    "badges": 3
+  },
+  {
+    "id": 2,
+    "name": "Priya S",
+    "batch": "2019",
+    "company": "Infosys",
+    "role": "Data Analyst",
+    "location": "Bangalore",
+    "skills": ["Python", "SQL", "Power BI"],
+    "career": [
+      { "year": "2019", "role": "Junior Analyst", "company": "Infosys" },
+      { "year": "2022", "role": "Data Analyst", "company": "Infosys" }
+    ],
+    "badges": 2
+  },
+  {
+    "id": 3,
+    "name": "Rahul M",
+    "batch": "2021",
+    "company": "Amazon",
+    "role": "Cloud Engineer",
+    "location": "Hyderabad",
+    "skills": ["AWS", "Docker", "Kubernetes"],
+    "career": [
+      { "year": "2021", "role": "Cloud Associate", "company": "Amazon" },
+      { "year": "2024", "role": "Cloud Engineer", "company": "Amazon" }
+    ],
+    "badges": 4
+  }
+]

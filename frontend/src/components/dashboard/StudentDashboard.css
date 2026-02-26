@@ -1,0 +1,75 @@
+.student-subtitle {
+  color: #6b7280;
+  margin-bottom: 35px;
+  font-size: 15px;
+}
+
+/* Stats Grid */
+.student-stats-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 25px;
+  margin-bottom: 50px;
+}
+
+.student-stat-card {
+  background: white;
+  padding: 30px;
+  border-radius: 14px;
+  box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+  transition: 0.3s;
+}
+
+.student-stat-card:hover {
+  transform: translateY(-5px);
+}
+
+.student-stat-card h2 {
+  margin: 0;
+  font-size: 26px;
+  color: #052c3f;
+}
+
+.student-stat-card p {
+  margin-top: 10px;
+  font-size: 14px;
+  color: #6b7280;
+}
+
+/* Controls */
+.student-section-title {
+  margin-bottom: 25px;
+  font-size: 20px;
+  color: #111827;
+}
+
+.student-control-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.student-control-card {
+  background: white;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+  transition: 0.3s;
+  cursor: pointer;
+}
+
+.student-control-card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 12px 30px rgba(0,0,0,0.08);
+}
+
+.student-control-card h3 {
+  margin-bottom: 12px;
+  font-size: 16px;
+  color: #052c3f;
+}
+
+.student-control-card p {
+  font-size: 14px;
+  color: #6b7280;
+}
